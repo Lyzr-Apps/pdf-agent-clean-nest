@@ -1,0 +1,15 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "695d705132e7bb62a51c79d7",
+  "test_message": "What is the main topic of the knowledge base?",
+  "expected_purpose": "Answer user questions from PDF knowledge base with source citations",
+  "timestamp": "2026-01-06T20:28:12.941636",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "I apologize, but I cannot determine the main topic of the knowledge base from the information currently provided. The additional information shows a placeholder for a knowledge base module, but there are no specific document details or content visible. To provide an accurate answer about the knowledge base's main topic, I would need more specific information about the documents that have been uploaded or indexed.\n\nIf you have a specific question about the documents, I'd be happy to help you search for information. Could you provide more context or a specific query about the content you're interested in?"
+  },
+  "raw_response": "I apologize, but I cannot determine the main topic of the knowledge base from the information currently provided. The additional information shows a placeholder for a knowledge base module, but there are no specific document details or content visible. To provide an accurate answer about the knowledge base's main topic, I would need more specific information about the documents that have been uploaded or indexed.\n\nIf you have a specific question about the documents, I'd be happy to help you search for information. Could you provide more context or a specific query about the content you're interested in?"
+}

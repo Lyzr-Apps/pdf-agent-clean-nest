@@ -259,3 +259,41 @@ export function isCriticalEvent(event: SSEEventBase & { type?: SSEEventType }): 
   ]
   return criticalTypes.includes(event.type as SSEEventType)
 }
+
+// =============================================================================
+// Chat Application Types
+// =============================================================================
+
+export interface ChatMessage {
+  id: string;
+  role: 'user' | 'assistant';
+  content: string;
+  sources?: ChatSource[];
+  timestamp: Date;
+}
+
+export interface ChatSource {
+  document: string;
+  page?: string | number;
+  excerpt?: string;
+}
+
+export interface ChatConversation {
+  id: string;
+  title: string;
+  messages: ChatMessage[];
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export interface ChatAgentResponse {
+  response: string;
+  sources?: ChatSource[];
+}
+
+export interface ChatState {
+  conversations: ChatConversation[];
+  activeConversationId: string | null;
+  isLoading: boolean;
+  error: string | null;
+}

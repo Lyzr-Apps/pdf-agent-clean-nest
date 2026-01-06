@@ -1,0 +1,43 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "695d705132e7bb62a51c79d7",
+  "agent_purpose": "Answer user questions from PDF knowledge base with source citations",
+  "description": "Searches uploaded PDF knowledge base to answer user queries accurately, provides source references, maintains conversation context for follow-up questions",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "I apologize, but I cannot determine the main topic of the knowledge base from the information currently provided. The additional information shows a placeholder for a knowledge base module, but there are no specific document details or content visible. To provide an accurate answer about the knowledge base's main topic, I would need more specific information about the documents that have been uploaded or indexed.\n\nIf you have a specific question about the documents, I'd be happy to help you search for information. Could you provide more context or a specific query about the content you're interested in?"
+  },
+  "test_timestamp": "2026-01-06T20:28:12.942257",
+  "test_passed": false
+}
